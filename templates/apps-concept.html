@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="description" content="A concept for Harry O’Brien’s project timeline: practical tools, learning apps, and a private time log.">
+    <title>Web apps · Concept · Harry O’Brien</title>
+    <link rel="icon" href="/static/profile.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/apps-concept.css">
+</head>
+<body>
+    <a class="skip-link" href="#projects">Skip to projects</a>
+    <div class="concept-notice">
+        <p>Concept preview <span aria-hidden="true">/</span> A possible new home for my projects.</p>
+        <a href="/apps/">View current apps page</a>
+    </div>
+
+    <div class="page-shell">
+        <header class="site-header">
+            <a class="identity" href="/">
+                <img src="/static/profile.webp" alt="" width="38" height="38">
+                <span>Harry O’Brien</span>
+            </a>
+            <nav aria-label="Main navigation">
+                <a href="/">Home</a>
+                <a href="#projects" aria-current="page">Web apps</a>
+                <a href="/cv/">CV</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="intro" aria-labelledby="page-title">
+                <div>
+                    <p class="eyebrow">A few things I’ve built</p>
+                    <h1 id="page-title">A problem.<br>A little <em>software.</em></h1>
+                </div>
+                <div class="intro-note">
+                    <p>Tools for getting the fiddly work done, making time for learning, and understanding where the day went.</p>
+                    <p>This is the trail so far, from my final year project to Time Log.</p>
+                    <a class="text-link" href="#projects">Explore the projects</a>
+                </div>
+            </section>
+
+            <div class="project-layout">
+                <aside class="project-index" aria-label="Project index">
+                    <div class="index-inner">
+                        <p class="eyebrow">Along the way</p>
+                        <nav aria-label="Jump to a project">
+                            <a href="#fyp">FYP</a>
+                            <a href="#ppt-narrator">PPT narrator</a>
+                            <a href="#ida-training-grant">IDA Training Grant</a>
+                            <a href="#ankgate">AnkGate</a>
+                            <a href="#masterki">MasterKi</a>
+                            <a href="#mathgate">MathGate</a>
+                            <a href="#time-log">Time Log <span>+ Day Review</span></a>
+                        </nav>
+                        <p class="index-note">In the order I built them.<br>Some are still running.<br>Some are part of the story.</p>
+                    </div>
+                </aside>
+
+                <section id="projects" class="projects" aria-label="Projects in chronological order">
+                    <ol class="timeline">
+                        <li id="fyp" class="project project-archive">
+                            <article aria-labelledby="fyp-title">
+                                <div class="project-topline"><p class="category">An undergraduate project</p><span class="badge retired">Retired</span></div>
+                                <h2 id="fyp-title">FYP</h2>
+                                <p class="project-subtitle">Incremental exercise testing</p>
+                                <p class="description">A web app version of my undergraduate final year project, built around incremental exercise testing.</p>
+                                <details><summary>About the archived app</summary><p>The public tool has been retired. It’s included here as part of the timeline; there is no live demo.</p></details>
+                            </article>
+                        </li>
+
+                        <li id="ppt-narrator" class="project project-archive">
+                            <article aria-labelledby="ppt-title">
+                                <div class="project-topline"><p class="category">Less repetitive work</p><span class="badge retired">Retired</span></div>
+                                <h2 id="ppt-title">PPT narrator</h2>
+                                <p class="project-subtitle">PowerPoint narration, in bulk</p>
+                                <p class="description">A tool for adding narration files to a PowerPoint presentation in one go, instead of attaching them slide by slide.</p>
+                                <details><summary>About the archived app</summary><p>The public narration tool has been retired. It’s part of the story, but is no longer available to run.</p></details>
+                            </article>
+                        </li>
+
+                        <li id="ida-training-grant" class="project">
+                            <article aria-labelledby="ida-title">
+                                <div class="project-topline"><p class="category">Tools for work</p><span class="badge">Website available</span></div>
+                                <h2 id="ida-title">IDA Training Grant</h2>
+                                <p class="project-subtitle">Making grant paperwork more manageable</p>
+                                <p class="description">Software to help Irish companies prepare IDA training grant applications, bringing staff submissions and the final export into one process.</p>
+                                <div class="project-bottom"><a class="project-link" href="https://idatraininggrant.com/">Visit website<span class="sr-only"> for IDA Training Grant</span></a><span class="platform">Business software</span></div>
+                            </article>
+                        </li>
+
+                        <li id="ankgate" class="project">
+                            <article aria-labelledby="ankgate-title">
+                                <div class="project-topline"><p class="category">Make the good habit happen</p><span class="badge">Website available</span></div>
+                                <h2 id="ankgate-title">AnkGate</h2>
+                                <p class="project-subtitle">Reviews before distractions</p>
+                                <p class="description">An Android app that blocks distracting apps until you’ve finished your daily reviews in your chosen AnkiDroid decks.</p>
+                                <div class="habit-rule" aria-label="Finish Anki reviews, then unlock distracting apps"><span>Finish Anki reviews</span><span class="rule-connector" aria-hidden="true"></span><span>Apps unlock</span></div>
+                                <div class="project-bottom"><a class="project-link" href="https://ankgate.com/">Visit website<span class="sr-only"> for AnkGate</span></a><span class="platform">Android beta</span></div>
+                            </article>
+                        </li>
+
+                        <li id="masterki" class="project project-featured">
+                            <article aria-labelledby="masterki-title">
+                                <div class="project-topline"><p class="category">Building on that idea</p><span class="badge">Website available</span></div>
+                                <div class="masterki-heading">
+                                    <div><h2 id="masterki-title">MasterKi</h2><p class="project-subtitle">Make better cards. Keep learning.</p></div>
+                                    <svg class="card-mark" width="100" height="92" viewBox="0 0 100 92" fill="none" aria-hidden="true"><rect x="12" y="19" width="57" height="65" rx="8" transform="rotate(-12 12 19)" stroke="currentColor" opacity=".4"/><rect x="34" y="5" width="57" height="70" rx="8" transform="rotate(8 34 5)" fill="#234348" stroke="currentColor"/><path d="m49 39 9 10 17-17" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </div>
+                                <p class="description">Flashcards with AI card creation, images, and audio, plus AnkiWeb sync. It brings the app blocking idea from AnkGate into the learning app itself.</p>
+                                <ul class="feature-list" aria-label="MasterKi features"><li>AI card creation</li><li>AnkiWeb sync</li><li>Phone app blocking</li></ul>
+                                <div class="project-bottom"><a class="project-link" href="https://masterki.org/">Visit website<span class="sr-only"> for MasterKi</span></a><span class="platform">Android · iPhone &amp; iPad · Mac</span></div>
+                            </article>
+                        </li>
+
+                        <li id="mathgate" class="project">
+                            <article aria-labelledby="mathgate-title">
+                                <div class="project-topline"><p class="category">Same principle, different subject</p><span class="badge">Website available</span></div>
+                                <h2 id="mathgate-title">MathGate</h2>
+                                <p class="project-subtitle">A little maths before the scroll</p>
+                                <p class="description">Blocks distracting apps until you’ve completed a Math Academy task for the day. Available as source code for Android and iPhone.</p>
+                                <div class="habit-rule" aria-label="Complete a Math Academy task, then unlock distracting apps"><span>Do a Math Academy task</span><span class="rule-connector" aria-hidden="true"></span><span>Apps unlock</span></div>
+                                <div class="project-bottom"><a class="project-link" href="https://mathgate.co/">Visit website<span class="sr-only"> for MathGate</span></a><span class="platform">Build from source · No store release</span></div>
+                            </article>
+                        </li>
+
+                        <li id="time-log" class="project project-private">
+                            <article aria-labelledby="timelog-title">
+                                <div class="project-topline"><p class="category">Understanding the day</p><span class="badge private">Private app</span></div>
+                                <h2 id="timelog-title">Time Log <span class="title-companion">with Day Review</span></h2>
+                                <p class="project-subtitle">Capture the moment. Review the day.</p>
+                                <p class="description">A personal time log for short voice check-ins. Day Review brings the check-ins and activity history together to help me understand where my time went.</p>
+                                <div class="private-note"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="1.7"/></svg><p>One app, including Day Review. The workspace and its data are private.</p></div>
+                                <div class="project-bottom"><a class="project-link" href="https://days.harryob.co/">Sign in to Day Review</a><span class="platform">Authorized access required</span></div>
+                            </article>
+                        </li>
+                    </ol>
+                    <div class="timeline-end"><span aria-hidden="true"></span><p>Still finding things worth building.</p></div>
+                </section>
+            </div>
+        </main>
+
+        <footer class="site-footer"><a href="/">Harry O’Brien</a><p>Personal projects, practical problems.</p><a href="/apps/">Current apps page</a></footer>
+    </div>
+</body>
+</html>

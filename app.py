@@ -18,6 +18,12 @@ def advice():
 def apps():
     return render_template('apps.html')
 
+@app.route('/apps/concept/')
+def apps_concept():
+    return render_template('apps-concept.html'), 200, {
+        'X-Robots-Tag': 'noindex, nofollow',
+    }
+
 @app.route('/quest-for-certainty/')
 def quest_for_certainty():
     return send_from_directory('static/quest-for-certainty', 'index.html')
